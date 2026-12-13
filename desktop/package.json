@@ -1,0 +1,7 @@
+{
+  "name": "mydesk-desktop",
+  "version": "2.5.0",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^31.0.0" }
+}
